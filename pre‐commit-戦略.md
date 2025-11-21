@@ -21,11 +21,11 @@
 ```mermaid
 flowchart TB
   A[pre-commit trigger]
-  A --> B[公式フック\n末尾空白削除\nEOF 修正\nYAML チェック]
-  A --> C[ローカルフック\n実行: poetry run python scripts/hooks/run_check_with_status.py]
-  C --> D[コミット段階のチェック\nblack\nisort\nflake8]
-  C --> E[プッシュ段階のチェック\nmypy\npylint\npytest]
-  D --> F[最終サマリ\nscripts/hooks/final_status_summary.py]
+  A --> B[公式フック<br/>末尾空白削除<br/>EOF 修正<br/>YAML チェック]
+  A --> C[ローカルフック<br/>実行：poetry run python scripts/hooks/run_check_with_status.py]
+  C --> D[コミット段階のチェック<br/>black<br/>isort<br/>flake8]
+  C --> E[プッシュ段階のチェック<br/>mypy<br/>pylint<br/>pytest]
+  D --> F[最終サマリ<br/>scripts/hooks/final_status_summary.py]
   E --> F
   F --> G[コミット結果: 成功 / 失敗]
 ```
